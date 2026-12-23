@@ -40,10 +40,10 @@ h1{margin-top:1.5rem;text-align:center;font-weight:600;font-size:clamp(2.625rem,
 .get b{display:block;font-size:1.1875rem;font-weight:700;line-height:1.25;letter-spacing:-.02em}
 .get small{display:block;font-size:.875rem;font-weight:600;line-height:1.35;color:#33421a}
 .get svg{margin-left:auto}
-.alt{display:block;width:fit-content;margin:.25rem auto 0;padding:.75rem .5rem;font-size:.9375rem;font-weight:500;color:var(--dim)}
-.alt u{color:var(--ink);text-decoration-color:var(--quiet);text-underline-offset:.2em}
+.ios{margin-top:.75rem;background:#1b1916;color:var(--ink)}
+.ios small{color:var(--dim)}
 
-.hero{display:block;width:88%;height:auto;margin:.5rem auto 0}
+.hero{display:block;width:88%;height:auto;margin:1.5rem auto 0}
 
 .links{list-style:none;padding:0;margin-top:1rem;border-top:1px solid var(--line)}
 .links li{border-bottom:1px solid var(--line)}
@@ -56,8 +56,8 @@ h1{margin-top:1.5rem;text-align:center;font-weight:600;font-size:clamp(2.625rem,
 /* Feedback on the press itself, instantly */
 .get:active,.links a:active{transform:scale(.98);transition-duration:.08s}
 .links a:active{opacity:.7}
-@media (max-width:22rem){.get{gap:.75rem;padding-right:1rem}.get b{font-size:1rem;white-space:nowrap}}
-@media (hover:hover){.get:hover{background:#c3e783}.links a:hover .go{transform:translateX(4px);color:var(--leaf)}}
+@media (max-width:22rem){.get{gap:.75rem;padding-right:.75rem}.get>svg{display:none}.get b{font-size:1rem;white-space:nowrap}}
+@media (hover:hover){.get:hover{background:#c3e783}.ios:hover{background:#292621}.links a:hover .go{transform:translateX(4px);color:var(--leaf)}}
 
 @media (min-width:60rem){
   .page{max-width:75rem;min-height:100vh;padding:3rem 4rem;display:grid;grid-template-columns:minmax(0,27.5rem) minmax(0,1fr);grid-template-rows:1fr repeat(6,auto) 1fr;column-gap:5rem}
@@ -66,7 +66,6 @@ h1{margin-top:1.5rem;text-align:center;font-weight:600;font-size:clamp(2.625rem,
   h1{grid-row:3;text-align:left;font-size:4rem;margin-left:-.04em}
   .sub{grid-row:4;text-align:left}
   .top{grid-row:5}.links{grid-row:6}.fine{grid-row:7;text-align:left}
-  .alt{margin-left:0;padding-left:0}
   .hero{grid-column:2;grid-row:1/-1;align-self:center;justify-self:center;margin:0;width:auto;max-width:100%;max-height:min(46rem,calc(100vh - 6rem))}
 }
 @media (prefers-reduced-motion:no-preference){
@@ -79,28 +78,32 @@ h1{margin-top:1.5rem;text-align:center;font-weight:600;font-size:clamp(2.625rem,
 </head>
 <body>
 <main class="page">
-  <div class="who"><img src="panda.png" alt="" width="32" height="32">Baby Panda Treks</div>
+  <a class="who" href="https://babypanda.top/"><img src="panda.png" alt="" width="32" height="32">Baby Panda Treks</a>
   <h1>Every place<br>has a story.</h1>
   <p class="sub">Heritage walks and treks, on your phone.</p>
   <div class="top">
-    <a class="get" href="https://thadam.babypanda.top/#install">
+    <a class="get" href="https://thadam.babypanda.top/downloads/Thadam-2.7.8.apk">
       <img src="thadam.svg" alt="" width="68" height="68">
-      <span><b>Download Thadam</b><small>Free for Android</small></span>
+      <span><b>Download for Android</b><small>Thadam, free</small></span>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.500 17.500 10M4 20.500h16"/></svg>
     </a>
-    <a class="alt" href="https://thadam.babypanda.top/app/">On iPhone? <u>Use it in your browser</u></a>
+    <a class="get ios" href="https://thadam.babypanda.top/app/">
+      <img src="thadam.svg" alt="" width="68" height="68">
+      <span><b>Use it in iOS</b><small>Opens in your browser</small></span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8.500 7H17v8.500"/></svg>
+    </a>
   </div>
   <img class="hero" src="hero-760.webp" srcset="hero-760.webp 760w, hero-1540.webp 1540w" sizes="(min-width:60rem) 600px, 88vw" width="1540" height="1664" alt="A golden model of the Thanjavur Big Temple standing on a phone that shows a walking route" fetchpriority="high">
   <ul class="links">
+    <li><a href="https://x.com/babypandatreks">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.500 3.500h4.300l12.700 17h-4.300zM20 3.500l-7 7.900M11 13.300l-6.700 7.200"/></svg>
+      <span><b>Twitter</b><small>@babypandatreks</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
     <li><a href="https://www.instagram.com/babypanda.top/">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r="1.100" fill="currentColor" stroke="none"/></svg>
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r="1.100" fill="currentColor" stroke="none"/></svg>
       <span><b>Instagram</b><small>@babypanda.top</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
-    <li><a href="https://babypanda.top/">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 19.500 9 7l4 7.500 2.500-4 6 9z"/></svg>
-      <span><b>Trek journal</b><small>babypanda.top</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
-    <li><a href="tel:+918667449954">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.500h3.500l1.800 4.500-2.300 1.700a12 12 0 0 0 6.300 6.300l1.700-2.300 4.500 1.800V19a1.800 1.800 0 0 1-1.800 1.800C10.500 20.800 3.200 13.500 3.200 5.300A1.800 1.800 0 0 1 5 3.500z"/></svg>
-      <span><b>Join the next trek</b><small>+91 86674 49954</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+    <li><a href="https://www.linkedin.com/company/babypandatreks/">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2.500"/><path d="M7.700 10.500V17M11.500 17v-6.500M11.500 13.400c0-1.700 1-2.900 2.600-2.900s2.400 1.100 2.400 2.900V17"/><circle cx="7.700" cy="7.500" r="1" fill="currentColor" stroke="none"/></svg>
+      <span><b>LinkedIn</b><small>Baby Panda Treks</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
   </ul>
   <p class="fine">Map data © OpenStreetMap contributors</p>
 </main>
