@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Baby Panda Treks: links</title>
+<meta name="description" content="Download Thadam, the free Android app for heritage walks and treks, and follow Baby Panda Treks.">
+<link rel="canonical" href="https://links.babypanda.top/">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://links.babypanda.top/">
+<meta property="og:title" content="Every place has a story. Download Thadam.">
+<meta property="og:description" content="Heritage walks and treks, on your phone. Free for Android, by Baby Panda Treks.">
+<meta property="og:image" content="https://links.babypanda.top/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;src:url(manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ink:#f5f1ea;--dim:#b3aa9d;--quiet:#958b7d;--leaf:#b4dc6c;--line:rgba(245,241,234,.16);font:100%/1.45 Manrope,system-ui,sans-serif}
+*{margin:0;box-sizing:border-box}
+html{background:#000;color:var(--ink);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;min-height:100svh}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:focus-visible{outline:2px solid var(--leaf);outline-offset:4px}
+svg{display:block;flex:none}
+
+.page{max-width:27.5rem;margin:auto;padding:max(1.25rem,env(safe-area-inset-top)) 1.5rem max(2rem,env(safe-area-inset-bottom))}
+.who{display:flex;align-items:center;justify-content:center;gap:.625rem;font-size:.9375rem;font-weight:600;letter-spacing:-.005em}
+.who img{width:2rem;height:2rem;background:#f5e9d6;object-fit:contain}
+h1{margin-top:1.5rem;text-align:center;font-weight:600;font-size:clamp(2.625rem,12.6vw,3.5rem);line-height:1.04;letter-spacing:-.04em;word-spacing:.05em}
+.sub{margin-top:.75rem;text-align:center;color:var(--dim);font-size:1.0625rem;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+
+.get{display:flex;align-items:center;gap:1rem;margin-top:1.5rem;padding-right:1.25rem;background:var(--leaf);color:#12180a;transition:transform .35s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.get img{width:4.25rem;height:4.25rem}
+.get b{display:block;font-size:1.1875rem;font-weight:700;line-height:1.25;letter-spacing:-.02em}
+.get small{display:block;font-size:.875rem;font-weight:600;line-height:1.35;color:#33421a}
+.get svg{margin-left:auto}
+.alt{display:block;width:fit-content;margin:.25rem auto 0;padding:.75rem .5rem;font-size:.9375rem;font-weight:500;color:var(--dim)}
+.alt u{color:var(--ink);text-decoration-color:var(--quiet);text-underline-offset:.2em}
+
+.hero{display:block;width:88%;height:auto;margin:.5rem auto 0}
+
+.links{list-style:none;padding:0;margin-top:1rem;border-top:1px solid var(--line)}
+.links li{border-bottom:1px solid var(--line)}
+.links a{display:flex;align-items:center;gap:1.125rem;min-height:4.75rem;padding:.875rem 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .2s}
+.links b{display:block;font-size:1.125rem;font-weight:600;line-height:1.3;letter-spacing:-.018em}
+.links small{display:block;font-size:.9375rem;font-weight:500;line-height:1.4;color:var(--dim)}
+.links .go{margin-left:auto;color:var(--quiet);transition:transform .35s cubic-bezier(.2,.8,.2,1),color .2s}
+.fine{margin-top:1.5rem;text-align:center;font-size:.8125rem;font-weight:500;color:var(--quiet)}
+
+/* Feedback on the press itself, instantly */
+.get:active,.links a:active{transform:scale(.98);transition-duration:.08s}
+.links a:active{opacity:.7}
+@media (max-width:22rem){.get{gap:.75rem;padding-right:1rem}.get b{font-size:1rem;white-space:nowrap}}
+@media (hover:hover){.get:hover{background:#c3e783}.links a:hover .go{transform:translateX(4px);color:var(--leaf)}}
+
+@media (min-width:60rem){
+  .page{max-width:75rem;min-height:100vh;padding:3rem 4rem;display:grid;grid-template-columns:minmax(0,27.5rem) minmax(0,1fr);grid-template-rows:1fr repeat(6,auto) 1fr;column-gap:5rem}
+  .page>*{grid-column:1}
+  .who{grid-row:2;justify-content:flex-start}
+  h1{grid-row:3;text-align:left;font-size:4rem;margin-left:-.04em}
+  .sub{grid-row:4;text-align:left}
+  .top{grid-row:5}.links{grid-row:6}.fine{grid-row:7;text-align:left}
+  .alt{margin-left:0;padding-left:0}
+  .hero{grid-column:2;grid-row:1/-1;align-self:center;justify-self:center;margin:0;width:auto;max-width:100%;max-height:min(46rem,calc(100vh - 6rem))}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero{animation:arrive 1.1s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes arrive{from{opacity:.25;transform:translateY(18px) scale(.97)}}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.get:active,.links a:active{transform:none}}
+@media (prefers-contrast:more){:root{--dim:#e0d9cd;--quiet:#cfc7ba;--line:rgba(245,241,234,.5)}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="who"><img src="panda.png" alt="" width="32" height="32">Baby Panda Treks</div>
+  <h1>Every place<br>has a story.</h1>
+  <p class="sub">Heritage walks and treks, on your phone.</p>
+  <div class="top">
+    <a class="get" href="https://thadam.babypanda.top/#install">
+      <img src="thadam.svg" alt="" width="68" height="68">
+      <span><b>Download Thadam</b><small>Free for Android</small></span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.500 17.500 10M4 20.500h16"/></svg>
+    </a>
+    <a class="alt" href="https://thadam.babypanda.top/app/">On iPhone? <u>Use it in your browser</u></a>
+  </div>
+  <img class="hero" src="hero-760.webp" srcset="hero-760.webp 760w, hero-1540.webp 1540w" sizes="(min-width:60rem) 600px, 88vw" width="1540" height="1664" alt="A golden model of the Thanjavur Big Temple standing on a phone that shows a walking route" fetchpriority="high">
+  <ul class="links">
+    <li><a href="https://www.instagram.com/babypanda.top/">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r="1.100" fill="currentColor" stroke="none"/></svg>
+      <span><b>Instagram</b><small>@babypanda.top</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+    <li><a href="https://babypanda.top/">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 19.500 9 7l4 7.500 2.500-4 6 9z"/></svg>
+      <span><b>Trek journal</b><small>babypanda.top</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+    <li><a href="tel:+918667449954">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.500h3.500l1.800 4.500-2.300 1.700a12 12 0 0 0 6.300 6.300l1.700-2.300 4.500 1.800V19a1.800 1.800 0 0 1-1.800 1.800C10.500 20.800 3.200 13.500 3.200 5.300A1.800 1.800 0 0 1 5 3.500z"/></svg>
+      <span><b>Join the next trek</b><small>+91 86674 49954</small></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+  </ul>
+  <p class="fine">Map data © OpenStreetMap contributors</p>
+</main>
+</body>
+</html>
